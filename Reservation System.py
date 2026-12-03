@@ -1,16 +1,3 @@
-# =============================================================================================================================================================================== #
-# =============================================================================================================================================================================== #
-
-#Modify the view_reservations function so that it processes the all_reservations parameter as a dictionary. The reservations can be listed in any order. Include the reservation ID in the output as shown here:
-
-
-#Modify the save_reservations function so that it processes the all_reservations parameter as a dictionary instead of a list. The reservations can be written in any order. The data written to the file should be the same as in Project 2, except that each line will begin with the reservation ID:
-
-
-#Modify the load_reservations function so that it takes into account that each line of the stored reservations begins with the reservation ID and that the function should return a new dictionary in the proper format. If there is an error when attempting to load the reservations, return an empty dictionary.
-
-
-
 
 
 '''
